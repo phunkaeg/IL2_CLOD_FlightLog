@@ -1,0 +1,7 @@
+{"event":"MISSION_STARTED","realTimeUtc":"2026-04-28T05:30:12.0000000Z","simTime":0.0,"missionNumber":0}
+{"event":"AIRCRAFT_TAKEOFF","realTimeUtc":"2026-04-28T05:32:18.0000000Z","simTime":126.0,"missionNumber":0,"shortName":"BoB_RAF_F_79Sqn_Early.003","army":1}
+{"event":"TRIGGER","realTimeUtc":"2026-04-28T05:36:01.0000000Z","simTime":349.0,"missionNumber":0,"triggerName":"RAID_CROSSED_COAST","active":true}
+{"event":"AIRCRAFT_DAMAGED","realTimeUtc":"2026-04-28T05:41:05.0000000Z","simTime":653.0,"missionNumber":0,"shortName":"BoB_LW_KG2_II.33","initiator":"BoB_RAF_F_79Sqn_Early.003","damageType":"Unknown"}
+{"event":"AIRCRAFT_KILLED","realTimeUtc":"2026-04-28T05:42:44.0000000Z","simTime":752.0,"missionNumber":0,"shortName":"BoB_LW_KG2_II.33","army":2}
+{"event":"AIRCRAFT_LANDED","realTimeUtc":"2026-04-28T05:55:09.0000000Z","simTime":1497.0,"missionNumber":0,"shortName":"BoB_RAF_F_79Sqn_Early.003","army":1}
+{"event":"MISSION_STOPPED","realTimeUtc":"2026-04-28T05:58:30.0000000Z","simTime":1698.0,"missionNumber":0}
